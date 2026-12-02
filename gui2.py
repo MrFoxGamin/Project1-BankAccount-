@@ -66,11 +66,3 @@ class Ui_LoggedInWindow(object):
         self.AmountLabel.setText(_translate("LoggedInWindow", "Amount:"))
 
 
-if __name__ == "__main__":
-    import sys
-    app = QtWidgets.QApplication(sys.argv)
-    LoggedInWindow = QtWidgets.QMainWindow()
-    ui = Ui_LoggedInWindow()
-    ui.setupUi(LoggedInWindow)
-    LoggedInWindow.show()
-    sys.exit(app.exec())

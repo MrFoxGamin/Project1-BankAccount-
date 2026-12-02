@@ -1,4 +1,5 @@
-import accounts
+from login_logic import *
+
 def main():
     application = QApplication([])
     window = Logic()
