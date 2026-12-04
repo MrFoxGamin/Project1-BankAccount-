@@ -1,3 +1,4 @@
-FirstName, LastName, Pin, Balance
-John, Doe, 1234, 1000
-Jane, Smith, 5678, 2000
+firstName, lastName, pin, balance
+john, doe, 1234, 1000
+jane, smith, 5678, 2000
+brayden, bang, 1508, 100000

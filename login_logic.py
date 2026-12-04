@@ -12,14 +12,15 @@ class Logic(QMainWindow, Ui_MainWindow):
         self.logged_in_user = None
 
     def login(self):
-        first_name = self.FNameInput.text()
-        last_name = self.LNameInput.text()
-        pin = self.lineEdit_3.text()
+        first_name = self.FNameInput.text().strip().lower()
+        last_name = self.LNameInput.text().strip().lower()
+        pin = self.lineEdit_3.text().strip()
 
         with open('accounts.csv', mode='r') as file:
             reader = csv.reader(file)
             for row in reader:
-                if row[0] == first_name and row[1] == last_name and row[2] == pin:
+                if row[0].strip() == first_name and row[1].strip() == last_name and row[2].strip() == pin:
+                    print(f"Login successful for {first_name} {last_name}.")
                     self.logged_in_user = row
                     self.open_logged_in_window()
                     return
@@ -28,3 +29,8 @@ class Logic(QMainWindow, Ui_MainWindow):
 
     def sign_up(self):
         pass
+
+    def open_logged_in_window(self):
+        self.account_logic_window = AccountLogic(self.logged_in_user)
+        self.account_logic_window.show()
+        self.close()

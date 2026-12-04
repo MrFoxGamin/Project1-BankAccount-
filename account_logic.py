@@ -7,9 +7,15 @@ class AccountLogic(QMainWindow, Ui_LoggedInWindow):
         super().__init__()
         self.setupUi(self)
         self.user = user
-        self.HelloLabel.setText(f"Hello, {self.user['first_name']} {self.user['last_name']}!")
-        self.BalanceLabel.setText(f"Balance: ${self.user['balance']}")
+        self.HelloLabel.setText(f"Hello, {self.user[0]} {self.user[1]}!")
+        self.BalanceLabel.setText(f"Balance: ${self.user[3]}")
         self.ProcessButton.clicked.connect(self.process_transaction)
         self.LogoutButton.clicked.connect(self.logout)
+
+    def process_transaction(self):
+        pass
+        
+    def logout(self):
+        self.close()
 
     
