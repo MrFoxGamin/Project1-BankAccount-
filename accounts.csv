@@ -1,4 +1,4 @@
-firstName, lastName, pin, balance
-john, doe, 1234, 1000
-jane, smith, 5678, 2000
-brayden, bang, 1508, 100000
+firstName, lastName, pin, balance, type
+john, doe, 1234, 1000, checkings
+jane, smith, 5678, 2000, checkings
+brayden, bang, 1508, 100000, checkings
