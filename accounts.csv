@@ -1,4 +1,10 @@
-firstName, lastName, pin, balance, type
-john, doe, 1234, 1000, checkings
-jane, smith, 5678, 2000, checkings
-brayden, bang, 1508, 100000, checkings
+firstName, lastName, pin, balance, type, depositCount
+john, doe, 1234, 1000.0, checkings
+jane, smith, 5678, 2000.0, checkings
+brayden, bang, 1508, 100000.0, checkings
+laura,ouellette,1113,100.0,checkings
+laura,ouellette,1113,100.0,savings,0
+aiden,puseman,0520,100.0,checkings
+aiden,puseman,0520,100.0,savings,0
+brayden,bang,1508,408.0,savings,0
+john,doe,1234,204.0,savings,0

@@ -37,7 +37,7 @@ class Ui_MainWindow(object):
         self.PinLabel.setAlignment(QtCore.Qt.AlignmentFlag.AlignRight|QtCore.Qt.AlignmentFlag.AlignTrailing|QtCore.Qt.AlignmentFlag.AlignVCenter)
         self.PinLabel.setObjectName("PinLabel")
         self.TextBox = QtWidgets.QLabel(parent=self.centralwidget)
-        self.TextBox.setGeometry(QtCore.QRect(40, 220, 211, 20))
+        self.TextBox.setGeometry(QtCore.QRect(0, 220, 301, 20))
         self.TextBox.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         self.TextBox.setObjectName("TextBox")
         self.FNameInput = QtWidgets.QLineEdit(parent=self.centralwidget)
@@ -88,11 +88,4 @@ class Ui_MainWindow(object):
         self.SavingsRadio.setText(_translate("MainWindow", "Savings"))
 
 
-if __name__ == "__main__":
-    import sys
-    app = QtWidgets.QApplication(sys.argv)
-    MainWindow = QtWidgets.QMainWindow()
-    ui = Ui_MainWindow()
-    ui.setupUi(MainWindow)
-    MainWindow.show()
-    sys.exit(app.exec())
+

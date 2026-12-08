@@ -27,7 +27,7 @@ class Ui_LoggedInWindow(object):
         self.WithdrawRadio.setGeometry(QtCore.QRect(260, 50, 95, 20))
         self.WithdrawRadio.setObjectName("WithdrawRadio")
         self.BalanceLabel = QtWidgets.QLabel(parent=self.centralwidget)
-        self.BalanceLabel.setGeometry(QtCore.QRect(150, 110, 191, 20))
+        self.BalanceLabel.setGeometry(QtCore.QRect(30, 110, 431, 20))
         self.BalanceLabel.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         self.BalanceLabel.setObjectName("BalanceLabel")
         self.ProcessButton = QtWidgets.QPushButton(parent=self.centralwidget)
